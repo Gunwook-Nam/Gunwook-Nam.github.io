@@ -7,7 +7,14 @@
 # Local drafts and Ruby dependencies
 /_drafts/
 /.ruby-version
+/.bundle/
 /vendor/
+
+# Python lab caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
 
 # Operating system metadata
 .DS_Store

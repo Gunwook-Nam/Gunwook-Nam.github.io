@@ -1,6 +1,6 @@
-# DoG: Doodles of Gunwook
+# DoG
 
-Personal blog for studying quantum chemistry and machine learning
+Doodles of Gunwook — personal blog for studying chemistry and machine learning
 
 [Page Link](https://gunwook-nam.github.io/)
 
