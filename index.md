@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Gunwook's Doodle
+title: "DoG: Doodles of Gunwook"
 permalink: /
 ---
 

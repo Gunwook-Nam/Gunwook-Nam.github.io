@@ -1,4 +1,4 @@
-# Gun Book
+# DoG: Doodles of Gunwook
 
 Personal blog for studying quantum chemistry and machine learning
 
